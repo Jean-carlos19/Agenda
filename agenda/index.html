@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contactos</title>
+</head>
+<body>
+
+    <section class="seccion_agenda">
+        <div class="div_secion div-titulo">
+            <h1 class="titulo_seccion titulo-agenda">Agenda de Contactos</h1>
+        </div>
+
+        <form action="" id="form-agenda" class="form_agenda">
+
+            <div class="div_form">
+                <img src="/img/agregar-usuario.png" alt="">
+                <h3 class="titulo_form titulo-registro">Registro de Contactos</h3>
+            </div>
+
+            <input type="text" placeholder="Ingrese su Nombre"  id="input-name" class="input_form input-name">
+            <input type="text" placeholder="Ingrese su Apellido"  id="input-apellido"  class="input_form input-apellido">
+            <input type="text" placeholder="Ingrese su Telefono"  id="input-telefono"  class="input_form input-telefono">
+
+            <!--MOSTRARA LOS CONTACTOS SOLO CUANDO TENGA UNO O MAS CONTACTOS AGREGADOS-->
+            <input type="submit" value="Agregar Contactos" class="input-submit">
+        </form>
+
+
+        <div id="contenedor-botones"></div>
+        <div id="contenedor-contactos" class="oculto" "></div>
+
+
+
+        <button id="btn-ver-contactos" class="btn-secundario">Ver Lista de Contactos</button>
+
+        <!--VENTANA MODAL, QUE MUESTRA LOS DATOS DEL API-->
+
+    <div id="modal-contactos" class="modal oculto">
+        <div class="modal-contenido">
+          <span id="cerrar-modal" class="cerrar">&times;</span>
+            <h2>Lista de Contactos Guardados</h2>
+            <div id="lista-api">
+        </div>
+    </div>
+
+</div>
+
+
+
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

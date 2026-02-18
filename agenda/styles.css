@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background-color: rgb(25, 50, 60);
+}
+
+.seccion_agenda{
+    max-width: 800px;
+    background-color: rgb(255, 255, 255);
+    padding: 12px 0;
+    margin: 5% auto;
+    border-radius: 4px;
+    box-shadow: 0 -1px 10px rgb(255, 255, 255);
+}
+
+.div-titulo{
+    padding: 12px 0;
+    border-bottom:2px solid rgb(106, 132, 142) ;
+}
+
+.titulo-agenda{
+    text-align: center;
+    color: rgb(25, 50, 60);
+    font-size: 2.2rem;
+}
+
+
+.form_agenda{
+    display: flex;
+    flex-direction: column;
+    padding: 12px 1rem;
+}
+
+.div_form{
+    display: flex;
+    align-items: center;
+    padding: 6px 2px;
+}
+
+.titulo-registro{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 12px;
+    font-size: 1.8rem;
+    color: rgb(48, 94, 112);
+}
+
+.input_form {
+    margin: 6px 0;
+    padding:16px 1rem;
+    background-color: transparent;
+    border: none;
+    box-shadow: -2px 2px 6px rgba(69, 68, 68, 0.212);
+    border-bottom-right-radius: 4px;
+    border-bottom: 4px;
+    border-left: 3px solid rgb(25, 50, 60);
+    outline: none;
+}
+
+::placeholder{
+    color: rgb(25, 50, 60);
+    font-size: 1rem;
+}
+
+.input-submit{
+    padding: 12px 0;
+    background-color: rgb(25, 50, 60);
+    color: white;
+    font-size: 1.1rem;
+    border-radius: 6px;
+    margin-top: 10px;
+    box-shadow: 0 0 12px rgb(37, 75, 91);
+    cursor: pointer;
+}
+
+
+.btn-secundario{
+    display: block;
+    margin: 20px auto;
+    background-color: rgb(25, 50, 60);
+    color: white;
+    padding: 12px 1rem;
+    border-radius: 6px;
+}
+
+
+
+
+
+/*ESTILOS DE LA VAENTANA :modal*/
+
+/* El modal (fondo oscuro transparente) */
+.modal {
+    position: fixed;
+    z-index: 100;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Caja blanca con los contactos */
+.modal-contenido {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 500px;
+    max-height: 70vh;
+    overflow-y: auto; /* Scroll si hay muchos contactos */
+    color: #333;
+}
+
+.cerrar {
+    float: right;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.oculto { display: none !important; }
